@@ -1,0 +1,111 @@
+[
+  {
+    "id": 1,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Barolo DOCG",
+    "category": "Rosso",
+    "description": "Un vino rosso piemontese corposo, con sentori di frutti rossi e spezie.",
+    "price": 39.9
+  },
+  {
+    "id": 2,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Chianti Classico",
+    "category": "Rosso",
+    "description": "Vino toscano dal gusto secco e armonico, ideale con piatti di carne.",
+    "price": 18.5
+  },
+  {
+    "id": 3,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Prosecco Superiore DOCG",
+    "category": "Spumante",
+    "description": "Vino bianco frizzante con note di mela verde e fiori bianchi.",
+    "price": 12.99
+  },
+  {
+    "id": 4,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Verdicchio dei Castelli di Jesi",
+    "category": "Bianco",
+    "description": "Bianco fresco e minerale delle Marche, ottimo con pesce e verdure.",
+    "price": 9.75
+  },
+  {
+    "id": 5,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Amarone della Valpolicella",
+    "category": "Rosso",
+    "description": "Vino intenso e strutturato, con note di ciliegia, cioccolato e spezie.",
+    "price": 44.0
+  },
+  {
+    "id": 6,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Falanghina del Sannio",
+    "category": "Bianco",
+    "description": "Vino fresco campano, floreale e leggermente fruttato, ottimo con antipasti.",
+    "price": 11.2
+  },
+  {
+    "id": 7,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Nero d'Avola Sicilia DOC",
+    "category": "Rosso",
+    "description": "Vino siciliano dal gusto pieno e avvolgente, con note di prugna e liquirizia.",
+    "price": 13.5
+  },
+  {
+    "id": 8,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Gewürztraminer Alto Adige",
+    "category": "Bianco Aromatico",
+    "description": "Aromatico e floreale, perfetto con cucina asiatica o formaggi erborinati.",
+    "price": 16.3
+  },
+  {
+    "id": 9,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Franciacorta Brut DOCG",
+    "category": "Spumante",
+    "description": "Metodo classico lombardo, elegante e secco, ottimo come aperitivo.",
+    "price": 27.8
+  },
+  {
+    "id": 10,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Etna Rosso DOC",
+    "category": "Rosso",
+    "description": "Vino vulcanico della Sicilia, minerale e speziato, da uve Nerello Mascalese.",
+    "price": 21.0
+  },
+
+  {
+    "id": 11,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Lugana DOC",
+    "category": "Bianco",
+    "description": "Vino bianco elegante e fresco del Lago di Garda, con sentori floreali e agrumati.",
+    "price": 14.5
+  },
+  {
+    "id": 12,
+    "createdAt": "2025-04-23T10:00:00Z",
+    "updatedAt": "2025-04-23T10:00:00Z",
+    "title": "Aglianico",
+    "category": "Rosso",
+    "description": "Rosso umbro ricco e tannico, con aromi intensi di mora, cacao e cuoio.",
+    "price": 32.0
+  }
+]
